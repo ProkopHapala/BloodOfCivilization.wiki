@@ -1,6 +1,6 @@
 # To Do
 
-## Short Term 
+### Short Term 
 * Mouse interaction ( Army.move_army_to_target )
 * Some GUI ( info boxes, spreadsheets )
 * Icons
@@ -11,7 +11,7 @@
   * Should it be parent or interface ? ( CombatantType? Military train? )
 * Map editor 
 
-## Long Term
+### Long Term
 * Model of economy
   * prices - computed based on supply&demand 
   * optimization of production ( based on market economy supply&demand  )
