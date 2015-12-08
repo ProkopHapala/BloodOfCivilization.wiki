@@ -1,15 +1,15 @@
 # To Do
 
 ### Short Term 
-* Mouse interaction ( Army.move_army_to_target )
+* **Mouse interaction** ( Army.move_army_to_target )
 * Some GUI ( info boxes, spreadsheets )
-* Icons
+* **Icons**
   * create `Sprite` structure where is stored transformed image ( rescaled, rotated, filtered ) image with it full-sized source image 
   * each `GameObject` can has optinal `Sprite` ? ( possibly also default static ? )
   * do icons for Army and City
 * Inherience structure of `Goods` ( Commodity(storable(e.g.coal),flowing(e.g.electricity), permanent(stationary(ProductionTool),vehicle(path,terrain(Military))) )
   * Should it be parent or interface ? ( CombatantType? Military train? )
-* Map editor 
+* **Map editor** 
 
 ### Long Term
 * Model of economy
@@ -18,5 +18,5 @@
 
 # considerations
 * Using spreadsheet
-  * JTable: http://docs.oracle.com/javase/tutorial/uiswing/components/table.html
+  * **JTable**: http://docs.oracle.com/javase/tutorial/uiswing/components/table.html
   * Store basic parameters of `GameObject`-derived classes (Comodities, military units ...) as a JTable ? What will be the performance ? 
