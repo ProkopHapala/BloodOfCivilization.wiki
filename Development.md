@@ -13,8 +13,8 @@
 
 ### Long Term
 * Model of economy
-  ***prices**- computed based on supply&demand 
-  * optimization of production ( based on market economy supply&demand  )
+  * **prices** - computed based on supply&demand 
+    * optimization of production ( based on market economy supply&demand  )
 
 # considerations
 * Using spreadsheet
