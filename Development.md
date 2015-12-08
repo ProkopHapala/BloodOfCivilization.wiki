@@ -12,11 +12,11 @@
 * **Map editor** 
 
 ### Long Term
-* Model of economy
+* **Model of economy**
   * **price model** - computed based on supply&demand 
     * optimization of production ( based on market economy supply&demand  )
 
 # considerations
-* Using spreadsheet
+* **Using spreadsheet**
   * **JTable**: http://docs.oracle.com/javase/tutorial/uiswing/components/table.html
   * Store basic parameters of `GameObject`-derived classes (Comodities, military units ...) as a JTable ? What will be the performance ? 
