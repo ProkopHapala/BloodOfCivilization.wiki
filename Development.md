@@ -2,7 +2,7 @@
 
 ### Short Term 
 * **Mouse interaction** ( Army.move_army_to_target )
-* Some GUI ( info boxes, spreadsheets )
+* Some **GUI** ( info boxes, spreadsheets )
 * **Icons**
   * create `Sprite` structure where is stored transformed image ( rescaled, rotated, filtered ) image with it full-sized source image 
   * each `GameObject` can has optinal `Sprite` ? ( possibly also default static ? )
@@ -13,7 +13,7 @@
 
 ### Long Term
 * Model of economy
-  * prices - computed based on supply&demand 
+  ***prices**- computed based on supply&demand 
   * optimization of production ( based on market economy supply&demand  )
 
 # considerations
