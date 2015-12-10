@@ -21,3 +21,6 @@
   * **JTable**: http://docs.oracle.com/javase/tutorial/uiswing/components/table.html
   * Store basic parameters of `GameObject`-derived classes (Comodities, military units ...) as a JTable ? What will be the performance ? 
   * make GameObject implement interface TabeModel https://docs.oracle.com/javase/8/docs/api/javax/swing/table/TableModel.html 
+* Serialization 
+  * How serialization internally works: http://stackoverflow.com/questions/17102207/how-java-serialization-works-internally
+  * Guide about serialization http://www.javapractices.com/topic/TopicAction.do?Id=45
