@@ -2,8 +2,6 @@
 
 ### Short Term 
 * do icons for Army and City
-* Inherience structure of `Goods` ( Commodity(storable(e.g.coal),flowing(e.g.electricity), permanent(stationary(ProductionTool),vehicle(path,terrain(Military))) )
-   * Should it be parent or interface ? ( CombatantType? Military train? )
 
 ### Long Term
 * **Model of economy**
@@ -11,6 +9,9 @@
     * optimization of production ( based on market economy supply&demand  )
 
 # considerations
+* Inherience structure of `Goods` ( Commodity(storable(e.g.coal),flowing(e.g.electricity), permanent(stationary(ProductionTool),vehicle(path,terrain(Military))) )
+   * Should it be parent or interface ? ( CombatantType? Military train? )
+   * maybe good application of Strategy design pattern ? https://www.youtube.com/watch?v=-NCgRD9-C6o&list=PLF206E906175C7E07&index=3
 * each `GameObject` can has optinal `Sprite` ? ( possibly also default static ? )
 * Serialization 
   * `transient` keyword for temporary variables ( transient properties are not stored when doing serialization )
