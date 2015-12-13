@@ -12,9 +12,8 @@
 
 # considerations
 * each `GameObject` can has optinal `Sprite` ? ( possibly also default static ? )
-* **Using spreadsheet**
-  * Store basic parameters of `GameObject`-derived classes (Comodities, military units ...) as a JTable ? What will be the performance ? 
 * Serialization 
+  * `transient` keyword for temporary variables ( transient properties are not stored when doing serialization )
   * How serialization internally works: 
      * http://stackoverflow.com/questions/17102207/how-java-serialization-works-internally
      * https://www.youtube.com/watch?v=nJrbbmySI70
