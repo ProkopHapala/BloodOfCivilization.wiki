@@ -9,11 +9,10 @@
     * optimization of production ( based on market economy supply&demand  )
 
 # Topics
-* [[Dev:Convoy]] [[Dev/Convoy]] [[Dev.Convoy]]
-* [Gathering resources]
-* [Economy]
-* [combat system]
-
+* [[Dev:Convoy]]
+* [[Dev:Land resources]]
+* [[Dev:Economy]]
+* [[Dev:Combat system]]
 
 # considerations
 * Inherience structure of `Goods` ( Commodity(storable(e.g.coal),flowing(e.g.electricity), permanent(stationary(ProductionTool),vehicle(path,terrain(Military))) )
