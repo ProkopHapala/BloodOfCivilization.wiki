@@ -2,13 +2,15 @@
 ### Route 
 
 1. **create some roads** between cities ( start from `BoC.Engine.Economy.Route` )
+  * it is assumed that one route is always between just two cities (on each end) and it is oriented ( for later use it is important if convoys goes from A-to-B or B-to-A direction ) 
   * road should be added to `public Set<Route> routes;` of `BoC.Engine.City`
+    * probably we should add it also to `public static HashMap< String, Route           > routes         = new HashMap<>( );` in `BoC.Engine.Globals()`
   * More difficult is specify through which map sites it should go ( see `BoC.Engine.WorldMap` and `BoC.Engine.Site` ). It is for further discussion how exactly specify and store the sites. We should probably store it as array `Site []` for run-time speed, but also `LinkedList<Site>` or `ArrayList<Site>` make sense to allow fast editing capability. 
   * _( optionally )_ add road creation functionality to editor. Again, It should be easy to add route by clicking on two cities, see `BoC.MapEditor.EditorUI`. A bit more harder would be draw the exact path through which map sites it goes. 
   * Route should extend `BoC.Engine.GameObject` class or implement `BoC.utils.StringIO` interface; add appropriate `fromString()` and `toString()` functions into Route class which allow initialization of route by string and it's storage to string ( in similar way as there are for other game ojects such as cities; see that for reference )
-  * load it from file ( usefull functions in `BoC.utils.FileSystem` )
+  * load it from file 
+     * usefull functions are in `BoC.utils.FileSystem`
      * it should load all roads on Game initialization in similar way how other game objects are initialized ( see. BoC.Engine.Globals.initGame() )
-  * it is assumed that one route is always between just two cities (on each end) and it is oriented ( for later use it is important if convoys goes from A-to-B or B-to-A direction ) 
 2. **make roads render** 
   * put appropriate `public void paint( GraphicsCanvas canvas )` into Route class and than call it from  `BoC.Engine.GraphicsCanvas.paint()`
 
