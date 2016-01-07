@@ -22,9 +22,9 @@
   * **Make the convoy move** ( by putting appropriate functions into Route and Convoy class, than call it from `BoC.Engine.Globals.update()` )
   * **Make the convoy render** as it is moving 
     * again put appropriate `public void paint( GraphicsCanvas canvas )` into Convoy class and call it from `Route.paint()` or directly from `BoC.Engine.GraphicsCanvas.paint()`  
-  * check when the Convoy arrive to other city (to the end of the route)
-     * when arrived the commodities it contains are added to the destination city store ( `City.comodities` )
-     * the Convoy is removed by removing all references to it ( e.g. from `Route.convoys`, and / or `Globals.convoys` ) to let the JVM GarbageCollector remove it from memory
+  * **check when the Convoy arrive to other city** (to the end of the route)
+     * when arrived the **commodities it contains are added to the destination city** store ( `City.comodities` )
+     * the **Convoy is removed** by removing all references to it ( e.g. from `Route.convoys`, and / or `Globals.convoys` ) to let the JVM GarbageCollector remove it from memory
         * _it would be good to check if there is no memory leak ( if after creating and finishing e.g. 100000 Convoys they were properly cleaned from memory by JVM GarbageCollector )_
 
 ## More ?
