@@ -8,6 +8,13 @@
   * **price model** - computed based on supply&demand 
     * optimization of production ( based on market economy supply&demand  )
 
+# Topics
+* [Dev:Convoy] [Dev/Convoy] [Dev.Convoy]
+* [Gathering resources]
+* [Economy]
+* [combat system]
+
+
 # considerations
 * Inherience structure of `Goods` ( Commodity(storable(e.g.coal),flowing(e.g.electricity), permanent(stationary(ProductionTool),vehicle(path,terrain(Military))) )
    * Should it be parent or interface ? ( CombatantType? Military train? )
